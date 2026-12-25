@@ -121,11 +121,6 @@ export default function Contact() {
                     {copied ? "Copied" : "Copy"}
                   </button>
                 </div>
-
-                {[
-                  { label: "GitHub", handle: "@username — placeholder", href: GITHUB_URL, Icon: GithubIcon },
-                  { label: "LinkedIn", handle: "in/username — placeholder", href: LINKEDIN_URL, Icon: LinkedinIcon },
-                ].map(({ label, handle, href, Icon }) => (
                   <a
                     key={label}
                     href={href}
