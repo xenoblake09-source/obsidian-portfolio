@@ -20,7 +20,7 @@ import { scrollToTarget } from "../lib/scroll";
 import { Eyebrow, Reveal } from "./Section";
 import Magnetic from "./Magnetic";
 
-const EMAIL = "hello@example.com"; // placeholder — replace with a real inbox
+const EMAIL = "const EMAIL = "xeno.blake09@gmail.com";
 const GITHUB_URL = "https://github.com/"; // placeholder profile
 const LINKEDIN_URL = "https://www.linkedin.com/"; // placeholder profile
 
