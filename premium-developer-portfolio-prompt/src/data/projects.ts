@@ -31,6 +31,26 @@ export const projects: Project[] = [
     featured: true,
   },
 
+  {
+  id: "kage",
+  number: "04",
+  title: "KAGE",
+  subtitle: "THE LAST SAMURAI",
+  description:
+    "An immersive cinematic anime experience inspired by Japanese samurai culture, featuring original characters, dark fantasy visuals, and scroll-driven animations.",
+  category: "Creative Experience",
+  image: "/images/kage-project.jpg",
+  liveUrl: "https://cinematic-anime-samurai-website.vercel.app/",
+  tags: [
+    "Anime Design",
+    "GSAP Animation",
+    "Interactive UI",
+    "Cinematic Web"
+  ],
+  year: "2026",
+  status: "In Development",
+  featured: true
+},
   // NEW PROJECTS: Add your future projects below.
   // Example BMW project — replace details after deployment.
   /*
