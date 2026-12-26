@@ -48,7 +48,7 @@ export const projects: Project[] = [
     "Cinematic Web"
   ],
   year: "2026",
-  status: "In Development",
+  status: "Live",
   featured: true
 },
   // NEW PROJECTS: Add your future projects below.
